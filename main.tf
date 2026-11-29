@@ -53,7 +53,7 @@ data "aws_iam_policy_document" "https_only" {
 
     resources = [
       aws_s3_bucket.this.arn,
-      "\${aws_s3_bucket.this.arn}/*",
+      "${aws_s3_bucket.this.arn}/*",
     ]
 
     condition {
