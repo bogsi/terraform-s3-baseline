@@ -1,0 +1,2 @@
+aws_region  = "eu-central-1"
+bucket_name = "change-me-app-artifacts-2026-unique"
